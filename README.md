@@ -42,9 +42,10 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 ![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
 
 ## OUTPUT
-<img width="1920" height="1080" alt="Screenshot (26)" src="https://github.com/user-attachments/assets/dc1e6b40-93a5-410c-a4ce-49845f52482d" />
-<img width="1920" height="1080" alt="Screenshot (25)" src="https://github.com/user-attachments/assets/2df283ed-9e8f-4388-8437-ac7f07941e1b" />
+<img width="1649" height="879" alt="Screenshot 2026-11-30 224408" src="https://github.com/user-attachments/assets/ff8163fa-f607-4158-8c20-fa17b4d77fc3" />
+
 
 
 ## RESULT
-Thus the given sketch is drawn and drafted using fusion 360 tool.
+<img width="1634" height="872" alt="Screenshot 2026-11-30 224319" src="https://github.com/user-attachments/assets/d4bb28fd-671a-4e11-a479-669b7670f216" />
+
